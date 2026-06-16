@@ -1,0 +1,25 @@
+export const portfolio = {
+  name: "Sangamesh J Balakundi",
+  role: "Junior AI Engineer",
+  company: "Fluentgrid",
+  email: "sangameshbalakundi98@gmail.com",
+  phone: "+91 8495802619",
+  linkedin: "https://www.linkedin.com/in/sangamesh-balakundi-b4a2ba21b/",
+  github: "https://github.com/your-github",
+  summary:
+    "Junior AI Engineer specializing in Generative AI, NLP, Large Language Models, Machine Learning and Cloud Technologies.",
+  skills: [
+    "Python",
+    "SQL",
+    "TensorFlow",
+    "PyTorch",
+    "LangChain",
+    "FastAPI",
+    "Docker",
+    "Kubernetes",
+    "AWS",
+    "Azure",
+    "React",
+    "Streamlit",
+  ],
+};
